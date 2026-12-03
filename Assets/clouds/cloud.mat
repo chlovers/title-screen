@@ -40,14 +40,14 @@ Material:
     m_Floats:
     - _QueueControl: 0
     - _QueueOffset: 0
-    - _cloud_alpha: 4.98
-    - _cloud_power: 1.31
-    - _cloud_scale: 91.04
-    - _distort_scale: 58.5
+    - _cloud_alpha: 7.13
+    - _cloud_power: 1.39
+    - _cloud_scale: 120
+    - _distort_scale: 60
     m_Colors:
-    - _Color: {r: 0.00096850714, g: 0.0040363567, b: 0.022813732, a: 0}
-    - _distor_speed: {r: 0.03, g: 0.02, b: 0, a: 0}
-    - _speed: {r: 0.01, g: 0.01, b: 0, a: 0}
+    - _Color: {r: 1, g: 1, b: 1, a: 0}
+    - _distor_speed: {r: 0.001, g: 0.001, b: 0, a: 0}
+    - _speed: {r: 0.001, g: 0.001, b: 0, a: 0}
   m_BuildTextureStacks: []
   m_AllowLocking: 1
 --- !u!114 &2256250415239966712
